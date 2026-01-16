@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Youtube Shorts Blocker",
+  "version": "1.0",
+  "description": "Remove as seções de Shorts do YouTube.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
